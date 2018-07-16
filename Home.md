@@ -1,4 +1,4 @@
-Welcome to the 'liveso' wiki!
+# Life's Principles for societies
 
 This project aims to gain insight into how well societies measure up to [Life's Principles](https://asknature.org/resource/lifes-principles) (LPs). LPs are a concept from the field of [biomimicry](https://youtu.be/sf4oW8OtaPY) where the solutions that have evolved in organisms are studied, their working principles abstracted from biology and adapted to be applied in sustainable innovation for better products, processes and systems. LPs are principles that recur over various species and can thus be seen as 'best practices' of living nature. They are used as guidelines for creating new solutions and as measure to evaluate designs.
 
