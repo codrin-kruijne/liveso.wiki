@@ -2,4 +2,5 @@
 * University of Oxford: [Our World in Data](https://ourworldindata.org)
 * The World Bank: [Open Data](https://data.worldbank.org)
 * World Resources Institute: [Datasets](http://datasets.wri.org)
+* [Data World](https://data.world)
 * [Open Data Handbook](http://opendatahandbook.org)
