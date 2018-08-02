@@ -7,3 +7,4 @@
   * [BuddyPress Group Project and Task Maagement](https://wordpress.org/plugins/taskbreaker-project-management/)
   * [BuddyPress Compliments](https://wordpress.org/plugins/buddypress-compliments/)
   * [WP Project Manager](https://wedevs.com/products/plugins/wp-project-manager-pro/buddypress/)
+* [OpenProject](https://www.openproject.org/pricing/#features)
