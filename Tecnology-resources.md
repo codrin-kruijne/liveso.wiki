@@ -4,5 +4,6 @@
 * [Natural Earth](https://www.naturalearthdata.com/features/) for map features
 * [R Spatial](http://www.rspatial.org/index.html)
 * [Hosted BuddyPress](https://wefoster.co/platform/peace-of-mind/)
-* * [BuddyPress Group Project and Task Maagement](https://wordpress.org/plugins/taskbreaker-project-management/)
-* * [BuddyPress Compliments](https://wordpress.org/plugins/buddypress-compliments/)
+  * [BuddyPress Group Project and Task Maagement](https://wordpress.org/plugins/taskbreaker-project-management/)
+  * [BuddyPress Compliments](https://wordpress.org/plugins/buddypress-compliments/)
+  * [WP Project Manager](https://wedevs.com/products/plugins/wp-project-manager-pro/buddypress/)
